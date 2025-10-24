@@ -37,7 +37,7 @@ wget 'https://olucdenver-my.sharepoint.com/:x:/g/personal/angelasofia_burkhartco
 
 To understand all parameters associated with DietMicrobeNet go to [Creating the Graph](https://github.com/acolorado1/DietMicrobeNet/blob/main/README.md#creating-the-graph) section in the README 
 
-In this tutorial there are going to be N scenarios which will help you decide the appropriate usage for your own data. For all scenarios 4 parameters are needed: 
+In this tutorial there are going to be 2 scenarios which will help you decide the appropriate usage for your own data. For all scenarios 4 parameters are needed: 
 
 1. test_sample file path 
 2. neo4j instance URI
