@@ -48,6 +48,8 @@ In this tutorial there are going to be 2 scenarios which will help you decide th
 
 Here will run a dry run with all parameters. At its core this program uses snakemake which allows you to test whether the workflow can run in the current environment and determine the amount of computation needed. 
 
+Remove dry run flag to create outputs. 
+
 ```
 python run_workflow.py \                                           
 --directories "/Data/test_sample" \
