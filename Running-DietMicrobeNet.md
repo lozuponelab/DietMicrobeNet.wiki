@@ -5,7 +5,7 @@ Getting started with DietMicrobeNet. Follow these steps to test run, and better 
 ## Before using this tool you will need: 
 
 1. Neo4j 
-* Install Neo4j desktop on your computer 
+* Install [Neo4j desktop](https://neo4j.com/download/?utm_source=GSearch&utm_medium=PaidSearch&utm_campaign=Evergreen&utm_content=AMS-Search-SEMBrand-Evergreen-None-SEM-SEM-NonABM&utm_term=neo4j%20desktop%20install&utm_adgroup=download&gad_source=1&gad_campaignid=20973570619&gbraid=0AAAAADk9OYoJzxpe1-kzvZ1aS0EAslXbj&gclid=CjwKCAjw3tzHBhBREiwAlMJoUooNEY8JhRyjOd7aWXTRNepkZ7u1sM8-3jbhalXoUxfQBAUomxM2PxoCrm8QAvD_BwE) on your computer 
 * Create a Neo4j account 
 * Create an instance: keeping track of the instance's **URI**, **user**, and **password** (_username defaults to neo4j_)
 2. Clone the repository and set up environment
