@@ -78,3 +78,7 @@ python run_workflow.py \
 --user "neo4j" \
 --p "12345678"
 ```
+
+## Results 
+
+All outputs will be located in the directories, in this case, you will find all outputs located in _/Data/test_sample/output_metORgen_ 
