@@ -7,9 +7,23 @@ Getting started with DietMicrobeNet. Follow these steps to test run, and better 
 1. Neo4j 
 * Install Neo4j desktop on your computer 
 * Create a Neo4j account 
-* Create an instance: keeping track of the instance's URI, user, and password (username defaults to neo4j)
-2. Clone the repository
-* 
+* Create an instance: keeping track of the instance's **URI**, **user**, and **password** (_username defaults to neo4j_)
+2. Clone the repository and set up environment
+
+```
+git clone https://github.com/acolorado1/DietMicrobeNet.git       # clone repo
+cd DietMicrobeNet                                                # move into this project directory 
+conda env create -f DMnet_env.yaml                               # create environment
+conda activate DietMicrobeNet                                    # activate environment 
+pip install -e .                                                 # set up directory structure 
+
+# get database information
+wget 'https://olucdenver-my.sharepoint.com/:x:/g/personal/angelasofia_burkhartcolorado_cuanschutz_edu/ESXx7vpypQFOt4iVv6x-ErkBykpAVS1fppQjYZkrxkDnAA?download=1' -O Data/CompoundExternalDescriptor.csv
+wget 'https://olucdenver-my.sharepoint.com/:x:/g/personal/angelasofia_burkhartcolorado_cuanschutz_edu/EYJUYQWmY9VDlYZIAXpzpvEBzhrnViFZQjrikXIla_aPPg?download=1' -O Data/Content.csv
+wget 'https://olucdenver-my.sharepoint.com/:x:/g/personal/angelasofia_burkhartcolorado_cuanschutz_edu/EXyRAlYs1htNlcwz5T67BxQBGO7HfOjmfIBlkOydM0BIAw?download=1' -O Data/Food.csv
+wget 'https://olucdenver-my.sharepoint.com/:x:/g/personal/angelasofia_burkhartcolorado_cuanschutz_edu/EbY2fD3JTcNLomKFqQhY5jABAXN-60A80PmkngRynazocg?download=1' -O Data/hmdb.csv
+```
+
 3. Test data 
 * Located in the */Data/test_sample* is all the data you need to start using the tool 
 * Comes with prebuilt diet files, but if you want to create your own: 
@@ -18,3 +32,49 @@ Getting started with DietMicrobeNet. Follow these steps to test run, and better 
 > * once you have added all food items download the CSV file 
 > * move downloaded file into the */Data/test_sample* directory 
 > > * you will have to remove the diet files that are included as they must have the same name 
+
+## Running DietMicrobeNet 
+
+To understand all parameters associated with DietMicrobeNet go to [Creating the Graph](https://github.com/acolorado1/DietMicrobeNet/blob/main/README.md#creating-the-graph) section in the README 
+
+In this tutorial there are going to be N scenarios which will help you decide the appropriate usage for your own data. For all scenarios 4 parameters are needed: 
+
+1. test_sample file path 
+2. neo4j instance URI
+3. neo4j instance username 
+4. neo4j instance password
+
+### Scenario 1: One sample + everything
+
+Here will run a dry run with all parameters. At its core this program uses snakemake which allows you to test whether the workflow can run in the current environment and determine the amount of computation needed. 
+
+```
+python run_workflow.py \                                           
+--directories "/Data/test_sample" \
+--metabolome \
+--genome \
+--e-weights \
+--n-weights \
+--include-orgs \
+--abundance-col "Abundance_RPKs" \
+--uri "neo4j://127.0.0.1:7687" \
+--user "neo4j" \
+--p "12345678"
+--dry-run
+```
+
+### Scenario 2: Two samples + metabolome + edge weights 
+
+Here you will run the workflow with two samples, but you only want graphs to be created using food metabolomes, and you don't want to include food frequencies. 
+
+For this to run you will need to make a copy of the _/test_sample_ directory and call it _/test_sample_2_
+
+```
+python run_workflow.py \                                           
+--directories "/Data/test_sample" "/Data/test_sample_2" \
+--metabolome \
+--e-weights \
+--uri "neo4j://127.0.0.1:7687" \
+--user "neo4j" \
+--p "12345678"
+```
