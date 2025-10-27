@@ -40,9 +40,11 @@ To understand all parameters associated with DietMicrobeNet go to [Creating the 
 In this tutorial there are going to be 2 scenarios which will help you decide the appropriate usage for your own data. For all scenarios 4 parameters are needed: 
 
 1. test_sample file path 
-2. neo4j instance URI
+2. neo4j instance URI 
 3. neo4j instance username 
 4. neo4j instance password
+
+Replace the Neo4j instance information in the examples with your own.
 
 ### Scenario 1: One sample + everything
 
