@@ -63,7 +63,7 @@ python run_workflow.py \
 --abundance-col "Abundance_RPKs" \
 --uri "neo4j://127.0.0.1:7687" \
 --user "neo4j" \
---p "12345678"
+--p "12345678" \
 --dry-run
 ```
 
@@ -75,7 +75,7 @@ For this to run you will need to make a copy of the _/test_sample_ directory and
 
 ```
 python run_workflow.py \                                           
---directories "Data/test_sample" "Data/test_sample_2" \
+--directories "Data/test_sample/" "Data/test_sample_2/" \
 --metabolome \
 --e-weights \
 --uri "neo4j://127.0.0.1:7687" \
