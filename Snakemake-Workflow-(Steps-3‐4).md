@@ -35,7 +35,7 @@ Things to know about the arguments:
  - uri, user, and p are parameters necessary for Neo4j query, must start an instance in your own Neo4j account 
  - cores, profiles, and dry-run are Snakemake specific arguments (see [Snakemake's official documentation](https://snakemake.readthedocs.io/en/stable/executing/cli.html))
 
-See [Wiki Scenarios]() for examples.
+See [Wiki Tutorial](https://github.com/acolorado1/DietMicrobeNet/wiki/Tutorial-for-Snakemake-Workflow-Usage) for examples.
 
 # Outputs 
 
