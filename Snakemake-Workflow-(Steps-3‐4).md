@@ -31,7 +31,7 @@ options:
 Things to know about the arguments: 
 
  - directories should be surrounded by quotes and separated by a space
- - metabolome, genome, e-weights, n-weights, and include-orgs should only be included if they are wanted 
+ - metabolome, genome, e-weights, n-weights, include-orgs, and all-foods should only be included if they are wanted 
  - uri, user, and p are parameters necessary for Neo4j query, must start an instance in your own Neo4j account 
  - cores, profiles, and dry-run are Snakemake specific arguments (see [Snakemake's official documentation](https://snakemake.readthedocs.io/en/stable/executing/cli.html))
 
