@@ -3,8 +3,8 @@
 Here is a list of required and optional arguments that can be accessed by typing `python run_workflow.py -h`:
 
 ```
-usage: run_workflow.py [-h] --directories DIRECTORIES [DIRECTORIES ...] [--metabolome] [--genome] [--e-weights] [--n-weights] [--include-orgs]
-                       [--abundance-col ABUNDANCE_COL] [--all-food] --uri URI --user USER --p P [--cores CORES] [--profile PROFILE] [--dry-run]
+usage: run_workflow.py [-h] --directories DIRECTORIES [DIRECTORIES ...] [--metabolome] [--genome] [--e-weights] [--n-weights] [--include-orgs] [--abundance-col ABUNDANCE_COL]
+                       [--all-food] [--cores CORES] [--profile PROFILE] [--dry-run]
 
 Wrapper for Snakemake workflow
 
@@ -20,12 +20,10 @@ options:
   --abundance-col ABUNDANCE_COL
                         Column name for abundance
   --all-food            Enable use of all foods from foodb
-  --uri URI             Neo4j URI instance
-  --user USER           Neo4j username for instance
-  --p P                 Neo4j password for instance
   --cores CORES         Number of cores to use
   --profile PROFILE     Snakemake profile to use
   --dry-run, -n         Perform a dry-run
+
 ```
 
 Things to know about the arguments: 
