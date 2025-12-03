@@ -11,7 +11,7 @@ Wrapper for Snakemake workflow
 options:
   -h, --help            show this help message and exit
   --directories DIRECTORIES [DIRECTORIES ...]
-                        List of input directories
+                        List of input directories, MUST be absolute paths
   --metabolome          Enable metabolome analysis
   --genome              Enable genome analysis
   --e-weights           Enable edge weights: read abundance
@@ -23,7 +23,6 @@ options:
   --cores CORES         Number of cores to use
   --profile PROFILE     Snakemake profile to use
   --dry-run, -n         Perform a dry-run
-
 ```
 
 Things to know about the arguments: 
