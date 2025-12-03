@@ -60,10 +60,10 @@ Here you will run the workflow with two samples, but you only want graphs to be 
 For this to run you will need to make a copy of the _/test_sample_ directory and call it _/test_sample_2_
 
 ```
-python run_workflow.py \                                           
+python run_workflow.py \
 --directories "Data/test_sample/" "Data/test_sample_2/" \
 --metabolome \
---e-weights 
+--e-weights
 ```
 
 ## Results 
