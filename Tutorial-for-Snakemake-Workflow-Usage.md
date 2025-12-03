@@ -42,7 +42,7 @@ Here will run a dry run with all parameters. At its core this program uses snake
 Remove dry run flag to create outputs. 
 
 ```
-python run_workflow.py \                                           
+python run_workflow.py \
 --directories "Data/test_sample" \
 --metabolome \
 --genome \
