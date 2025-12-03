@@ -4,11 +4,7 @@ Getting started with DietMicrobeNet. Follow these steps to test run, and better 
 
 ## Before using this tool you will need: 
 
-1. Neo4j 
-* Install [Neo4j desktop](https://neo4j.com/download/?utm_source=GSearch&utm_medium=PaidSearch&utm_campaign=Evergreen&utm_content=AMS-Search-SEMBrand-Evergreen-None-SEM-SEM-NonABM&utm_term=neo4j%20desktop%20install&utm_adgroup=download&gad_source=1&gad_campaignid=20973570619&gbraid=0AAAAADk9OYoJzxpe1-kzvZ1aS0EAslXbj&gclid=CjwKCAjw3tzHBhBREiwAlMJoUooNEY8JhRyjOd7aWXTRNepkZ7u1sM8-3jbhalXoUxfQBAUomxM2PxoCrm8QAvD_BwE) on your computer 
-* Create a Neo4j account 
-* Create an instance: keeping track of the instance's **URI**, **user**, and **password** (_username defaults to neo4j_)
-2. Clone the repository and set up environment
+1. Clone the repository and set up environment
 
 ```
 git clone https://github.com/acolorado1/DietMicrobeNet.git       # clone repo
@@ -24,7 +20,7 @@ wget 'https://olucdenver-my.sharepoint.com/:x:/g/personal/angelasofia_burkhartco
 wget 'https://olucdenver-my.sharepoint.com/:x:/g/personal/angelasofia_burkhartcolorado_cuanschutz_edu/EbY2fD3JTcNLomKFqQhY5jABAXN-60A80PmkngRynazocg?download=1' -O Data/hmdb.csv
 ```
 
-3. Test data 
+2. Test data 
 * Located in the */Data/test_sample* is all the data you need to start using the tool 
 * Comes with prebuilt diet files, but if you want to create your own: 
 > * run `streamlit run /src/get_foods.py`
@@ -37,14 +33,7 @@ wget 'https://olucdenver-my.sharepoint.com/:x:/g/personal/angelasofia_burkhartco
 
 To understand all parameters associated with DietMicrobeNet go to [Creating the Graph](https://github.com/acolorado1/DietMicrobeNet/blob/main/README.md#creating-the-graph) section in the README 
 
-In this tutorial there are going to be 2 scenarios which will help you decide the appropriate usage for your own data. For all scenarios 4 parameters are needed: 
-
-1. test_sample file path 
-2. neo4j instance URI 
-3. neo4j instance username 
-4. neo4j instance password
-
-Replace the Neo4j instance information in the examples with your own.
+In this tutorial there are going to be 2 scenarios which will help you decide the appropriate usage for your own data. For all scenarios 4 parameters are needed `test_sample` file path is needed.
 
 ### Scenario 1: One sample + everything
 
@@ -61,9 +50,6 @@ python run_workflow.py \
 --n-weights \
 --include-orgs \
 --abundance-col "Abundance_RPKs" \
---uri "neo4j://127.0.0.1:7687" \
---user "neo4j" \
---p "12345678" \
 --dry-run
 ```
 
@@ -77,12 +63,9 @@ For this to run you will need to make a copy of the _/test_sample_ directory and
 python run_workflow.py \                                           
 --directories "Data/test_sample/" "Data/test_sample_2/" \
 --metabolome \
---e-weights \
---uri "neo4j://127.0.0.1:7687" \
---user "neo4j" \
---p "12345678"
+--e-weights 
 ```
 
 ## Results 
 
-All outputs will be located in the directories, in this case, you will find all outputs located in _/Data/test_sample/output_metORgen_ 
+All outputs will be located in the sample directories, in this case, you will find all outputs located in _/Data/test_sample/output_metORgen_ 
