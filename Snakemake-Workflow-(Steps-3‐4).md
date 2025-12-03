@@ -27,7 +27,7 @@ options:
 
 Things to know about the arguments: 
 
- - directories should be surrounded by quotes and separated by a space
+ - directories should be surrounded by quotes and separated by a space, THEY ALSO MUST BE ABSOLUTE PATHS
  - metabolome, genome, e-weights, n-weights, include-orgs, and all-foods should only be included if they are wanted 
  - cores, profiles, and dry-run are Snakemake specific arguments (see [Snakemake's official documentation](https://snakemake.readthedocs.io/en/stable/executing/cli.html))
 
