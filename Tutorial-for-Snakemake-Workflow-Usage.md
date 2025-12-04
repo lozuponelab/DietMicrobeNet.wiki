@@ -62,7 +62,7 @@ For this to run you will need to make a copy of the _/test_sample_ directory and
 
 ```
 python run_workflow.py \
---directories "/absolute/path/to/Data/test_sample/" "/absolute/path/to/Data/test_sample_2/" \
+--directories "/absolute/path/to/Data/test_sample" "/absolute/path/to/Data/test_sample_2" \
 --metabolome \
 --e-weights
 ```
