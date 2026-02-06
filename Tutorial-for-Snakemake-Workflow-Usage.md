@@ -45,7 +45,7 @@ Remove dry run flag to create outputs.
 ```
 python run_workflow.py \
 --directories "/absolute/path/to/Data/test_sample" \
---metabolome \
+--foodb \
 --genome \
 --e-weights \
 --n-weights \
@@ -54,7 +54,7 @@ python run_workflow.py \
 --dry-run
 ```
 
-### Scenario 2: Two samples + metabolome + edge weights 
+### Scenario 2: Two samples + foodb + edge weights 
 
 Here you will run the workflow with two samples, but you only want graphs to be created using food metabolomes, and you only want to include read abundance as edge weights. 
 
@@ -63,7 +63,7 @@ For this to run you will need to make a copy of the _/test_sample_ directory and
 ```
 python run_workflow.py \
 --directories "/absolute/path/to/Data/test_sample" "/absolute/path/to/Data/test_sample_2" \
---metabolome \
+--foodb \
 --e-weights
 ```
 
