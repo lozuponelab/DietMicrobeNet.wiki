@@ -3,7 +3,7 @@
 Here is a list of required and optional arguments that can be accessed by typing `python run_workflow.py -h`:
 
 ```
-usage: run_workflow.py [-h] --directories DIRECTORIES [DIRECTORIES ...] [--metabolome] [--genome] [--e-weights] [--n-weights] [--include-orgs] [--abundance-col ABUNDANCE_COL]
+usage: run_workflow.py [-h] --directories DIRECTORIES [DIRECTORIES ...] [--foodb] [--genome] [--e-weights] [--n-weights] [--include-orgs] [--abundance-col ABUNDANCE_COL]
                        [--all-food] [--cores CORES] [--profile PROFILE] [--dry-run]
 
 Wrapper for Snakemake workflow
@@ -12,8 +12,8 @@ options:
   -h, --help            show this help message and exit
   --directories DIRECTORIES [DIRECTORIES ...]
                         List of input directories, MUST be absolute paths
-  --metabolome          Enable metabolome analysis
-  --genome              Enable genome analysis
+  --foodb               Enable foodb based analysis
+  --genome              Enable genome based analysis
   --e-weights           Enable edge weights: read abundance
   --n-weights           Enable node weights: food frequency
   --include-orgs        Include organisms
@@ -28,7 +28,7 @@ options:
 Things to know about the arguments: 
 
  - directories should be surrounded by quotes and separated by a space, THEY ALSO MUST BE ABSOLUTE PATHS
- - metabolome, genome, e-weights, n-weights, include-orgs, and all-foods should only be included if they are wanted 
+ - foodb, genome, e-weights, n-weights, include-orgs, and all-foods should only be included if they are wanted 
  - cores, profiles, and dry-run are Snakemake specific arguments (see [Snakemake's official documentation](https://snakemake.readthedocs.io/en/stable/executing/cli.html))
 
 See [Wiki Tutorial](https://github.com/acolorado1/DietMicrobeNet/wiki/Tutorial-for-Snakemake-Workflow-Usage) for examples.
@@ -69,7 +69,7 @@ my_directory/
     ├──food_item_kos.csv
     ├──microbe_compound_report.html
     └──food_compound_report.html
-└──output_met/
+└──output_fdb/
     ├──AMON_output/
         ├──AMON_log.txt
         ├──gene_set_1_enrichment.tsv
@@ -92,7 +92,7 @@ my_directory/
     └──food_compound_report.html
 ```
 
-- output_gen and output_met are outputs created from whole genome and metabolome methods respectively
+- output_gen and output_fdb are outputs created from whole genome and foodb methods respectively
 - in output_gen/org_KO file there will be as many text files as there are food items (this is represented by *a_file_for_every_food.txt* )
 - graph outputs include node and edge dataframes as well as histograms of node and edge weights if those were included. It also includes Neo4j query results and a report.  
 - food_compound_report.html gives information on the compounds found in each food 
