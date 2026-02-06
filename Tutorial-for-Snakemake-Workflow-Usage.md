@@ -69,4 +69,4 @@ python run_workflow.py \
 
 ## Results 
 
-All outputs will be located in the sample directories, in this case, you will find all outputs located in _/Data/test_sample/output_metORgen_ 
+All outputs will be located in the sample directories, in this case, you will find all outputs located in _/Data/test_sample/output_fdbORgen_ 
