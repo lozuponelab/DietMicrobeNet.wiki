@@ -4,7 +4,7 @@ These are general notes for anyone continuing the development and maintenance of
 
 ## Versioning 
 
-The versioning in this repo follows standard conventions **MAJOR.MINOR.BUG (v1.0.11)**
+The versioning in this repo follows standard conventions **MAJOR.MINOR.BUG (for example: v1.0.11)**
 
 ## Updating documention (website)
 
