@@ -18,7 +18,9 @@ If you want to add images, add them to the `/img/` directory and then reference 
 
 ### Pushing Changes to Github and Deploying 
 
-The website is automatically updated with each new [tag](https://docs.github.com/en/rest/git/tags?apiVersion=2026-03-10) (v#.#.#). To do this in your local terminal: 
+The website is automatically updated with each new [tag](https://docs.github.com/en/rest/git/tags?apiVersion=2026-03-10) (v#.#.#). Every new tag should be recorded in the `docs-site/docs/CHANGELOG.md` file so that a developer can refernce previous versions.
+
+To do this in your local terminal: 
 
 ```
 git tag -a v1.0.0 -m "decribe tag (e.g., initial stable release)"      # change version number with each tag, here tag is v1.0.0
