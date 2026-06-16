@@ -45,3 +45,12 @@ git push origin v1.0.1
 git pull                 
 ```
 
+## Retrieving Whole Genome usage (v1.2.0)
+
+In version 1.2.0 of the package you can access methods to develop networks using whole genomes from KEGG. This is later deprecated and will not be maintained but you can still use the old code. 
+
+To do this: 
+
+1. Go to the repo's [documentation](https://acolorado1.github.io/DietMicrobeNet/latest/) and click 1.2.0 
+2. Where it says `git clone <url>` in the installation instructions, instead type `git clone --branch v1.2.0 --depth 1 <repository_url>`
+
