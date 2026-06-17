@@ -2,6 +2,10 @@
 
 These are general notes for anyone continuing the development and maintenance of DietMicrobeNet.
 
+## Updating databases 
+
+This repo has a user call two databases: FooDB and HMDB
+
 ## Versioning 
 
 The versioning in this repo follows standard conventions **vMAJOR.MINOR.BUG (for example: v1.0.11)**
