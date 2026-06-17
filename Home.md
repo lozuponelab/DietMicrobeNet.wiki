@@ -4,11 +4,37 @@ These are general notes for anyone continuing the development and maintenance of
 
 ## Updating databases 
 
-This repo has a user call two databases: FooDB and HMDB
+This repo has a user call two databases, **FooDB (pre-release version 1.0)** and **HMDB (version 5.0)**, but you do not need all information found in each database.
 
+### Updating FooDB 
+
+- Download FooDB CSV file 
+- Extract 3 files: `CompoundExternalDescriptor.csv`, `Content.csv`, and `Food.csv` and replace them in the OneDrive that Cathy has access to named `FilesToBigForGit`
+- Create a new All Foods files (this is so users can use the whole database instead of picking certain foods) 
+    - `foodb_foods_dataframe.csv`: you can create file will from the `Food.csv` and the script found in the repo `DietMicrobeNet/Data/AllFood/GetAllFoods.R`, and then replace old file with new found in that same directory `DietMicrobeNet/Data/AllFood/`
+    - `food_meta.csv`: to create this file use script `src/dietmicrobe/comp_FooDB.R`, this takes the `foodb_foods_dataframe.csv` you just created, `Content.csv`, and `CompoundExternalDescriptor.csv`, and replace this in the OneDrive that Cathy has access to named `FilesToBigForGit`
+
+### Updating HMDB 
+
+- Download `AllMetabolites.xml`
+- Use script in `DietMicrobeNet/src/Supplementalfunctions/subset_hmdb.py` to subset the database to what is required for this package and name resulting file `hmdb.csv`
+- Put `hmdb.csv` in OneDrive that Cathy has access to named `FilesToBigForGit`
+
+### For Files in OneDrive 
+
+Ensure sharing links for all files permissions are set to *anyone with link can edit* and updated in the [docs](https://lozuponelab.github.io/DietMicrobeNet/latest/), and should looks like `wget '<url>?download=1' -O <file_path>`
+
+> [!WARNING] 
+> You MUST add the *?download=1* to the url so that `wget` works 
+
+***
+   
 ## Versioning 
 
 The versioning in this repo follows standard conventions **vMAJOR.MINOR.BUG (for example: v1.0.11)**
+
+
+***
 
 ## Updating documention (website)
 
@@ -48,6 +74,8 @@ git tag -a v1.0.1 -m "decribe tag (e.g., bug fix)"
 git push origin v1.0.1                                
 git pull                 
 ```
+
+***
 
 ## Retrieving Whole Genome usage (v1.2.0)
 
