@@ -33,6 +33,9 @@ Ensure sharing links for all files permissions are set to *anyone with link can 
 
 The versioning in this repo follows standard conventions **vMAJOR.MINOR.BUG (for example: v1.0.11)**
 
+>[!NOTE]
+> Please *remember* to update the `VERSION` file.
+
 
 ***
 
